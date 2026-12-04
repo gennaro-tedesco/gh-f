@@ -94,3 +94,4 @@ See also the complete family of extensions
 
 - [gh-s](https://github.com/gennaro-tedesco/gh-s) to search for repositories with interactive prompt
 - [gh-i](https://github.com/gennaro-tedesco/gh-i) to search for github issues with interactive prompt
+- [gh-radar](https://github.com/gennaro-tedesco/gh-radar) your github activity on the radar
